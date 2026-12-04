@@ -1,6 +1,55 @@
 {
  "items": [
   {
+   "t": "2026-12-04 06:59",
+   "tag": "Doanh nghiệp",
+   "title": "Kinh doanh và Phát triển Bình Dương (TDC): Điều chỉnh giảm 58,3% kế hoạch lợi nhuận năm 2026",
+   "sum": "TDC hạ kế hoạch 2026: doanh thu còn 1.885,26 tỷ đồng (-47,9%), lợi nhuận sau thuế 113,78 tỷ đồng (-58,3%), cổ tức dự kiến vẫn 10%. 9 tháng doanh thu 1.137,19 tỷ đồng (-13,5%), LNST 27,56 tỷ đồng (-82,5%). Cổ phiếu giảm 55,2% từ 19/5/2025 về 5.990 đồng, dưới MA200.",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
+   "t": "2026-12-03 21:35",
+   "tag": "Doanh nghiệp",
+   "title": "Vinasun (VNS): Tổng giám đốc đăng ký mua hơn 6 triệu cổ phiếu",
+   "sum": "Ông Đặng Thành Duy đăng ký mua 6.055.451 cp VNS từ 09/12/2026 đến 07/01/2027 (nhận chuyển nhượng), nâng sở hữu từ 5,73% lên 14,65%; nếu hoàn thành, cùng gia đình nắm 51,48% và cổ đông đã chấp thuận không chào mua công khai. Quý III lỗ sau thuế 54,89 tỷ đồng; 9 tháng lỗ 68,82 tỷ đồng. VNS đóng cửa 3/12 ở 5.240 đồng.",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
+   "t": "2026-12-03 21:32",
+   "tag": "Doanh nghiệp",
+   "title": "Địa ốc Hoàng Quân (HQC) miễn nhiệm Giám đốc tài chính sau hơn 8 tháng bổ nhiệm",
+   "sum": "HQC miễn nhiệm bà Nguyễn Thị Diểm khỏi chức Giám đốc tài chính, hiệu lực 03/12/2026, do bà xin từ nhiệm vì lý do cá nhân (bổ nhiệm từ 23/3/2026). 9 tháng doanh thu 92,63 tỷ đồng (+81,6%), LNST 15,8 tỷ đồng (-12,9%). HQC đóng cửa 3/12 ở 1.690 đồng.",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
+   "t": "2026-12-03 14:37",
+   "tag": "Doanh nghiệp",
+   "title": "Everland (EVG) muốn thoái toàn bộ vốn tại Everland An Giang",
+   "sum": "HĐQT EVG thông qua chủ trương chuyển nhượng toàn bộ cổ phần tại CTCP Everland An Giang, dự kiến hoàn thành trong tháng 12/2026; giá và đối tác chưa công bố. Lý do: điều chỉnh chiến lược 2026–2030, tập trung đô thị, nhà ở, khu công nghiệp và bất động sản cho thuê.",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
+   "t": "2026-12-03 14:24",
+   "tag": "Doanh nghiệp",
+   "title": "Nông nghiệp BAF Việt Nam (BAF) phân phối thành công toàn bộ 40,54 triệu cổ phiếu, thu ròng hơn 607 tỷ đồng",
+   "sum": "BAF phân phối hết 40.536.100 cp giá 15.000 đồng/cp, thu khoảng 608,04 tỷ đồng (ròng 607,67 tỷ) từ 1.114 nhà đầu tư; dùng trả công nợ nhà cung cấp cám, giống heo, nguyên liệu. 9 tháng doanh thu ~5.956 tỷ đồng (+63,3%), LNST 331,1 tỷ đồng (-9,4%).",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
+   "t": "2026-12-03 14:21",
+   "tag": "Doanh nghiệp",
+   "title": "Long Hậu (LHG) sắp đầu tư dự án với vốn đầu tư 473,8 tỷ đồng tại Đà Nẵng",
+   "sum": "LHG thông qua chủ trương đầu tư dự án Nhà xưởng công nghệ cao Long Hậu – Đà Nẵng – Lô J4 (giai đoạn 2) tại Khu công nghệ cao Đà Nẵng, diện tích 85.730 m², vốn 473,8 tỷ đồng (đã gồm VAT), dự kiến khởi công trong năm 2026.",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
+   "t": "2026-12-03 11:32",
+   "tag": "Doanh nghiệp",
+   "title": "Chứng khoán Bảo Việt (BVS) chia cổ tức bằng tiền mặt, tỷ lệ 10%",
+   "sum": "BVS chi cổ tức năm 2025 bằng tiền 10% (1.000 đồng/cp), khoảng 72,2 tỷ đồng: GDKHQ 11/12/2026, chốt danh sách 14/12/2026, chi trả dự kiến 22/12/2026.",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
    "t": "2026-12-03 07:31",
    "tag": "Doanh nghiệp",
    "title": "Nhà Khang Điền (KDH) sắp lấy ý kiến cổ đông bằng văn bản",
