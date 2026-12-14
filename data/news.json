@@ -1,6 +1,69 @@
 {
  "items": [
   {
+   "t": "2026-12-12 09:07",
+   "tag": "Doanh nghiệp",
+   "title": "Chứng khoán Dầu khí (PSI) bị xử phạt 197,5 triệu đồng do vi phạm nghĩa vụ công bố thông tin",
+   "sum": "PSI bị xử phạt 197,5 triệu đồng vì vi phạm nghĩa vụ công bố thông tin.",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
+   "t": "2026-12-12 08:34",
+   "tag": "Doanh nghiệp",
+   "title": "Hoá chất Đức Giang (DGC) kéo dài thời gian triển khai dự án Nghi Sơn thêm hơn 1 năm",
+   "sum": "DGC điều chỉnh, kéo dài thêm hơn một năm thời gian triển khai dự án Nghi Sơn.",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
+   "t": "2026-12-12 07:10",
+   "tag": "Doanh nghiệp",
+   "title": "Lizen (LCG): Lãnh đạo đăng ký bán 8 triệu cổ phiếu",
+   "sum": "Lãnh đạo Lizen (LCG) đăng ký bán 8 triệu cổ phiếu.",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
+   "t": "2026-12-12 06:59",
+   "tag": "Doanh nghiệp",
+   "title": "Tôn Đông Á (GDA) muốn sáp nhập công ty con có vốn điều lệ 190 tỷ đồng",
+   "sum": "GDA đề xuất sáp nhập công ty con có vốn điều lệ 190 tỷ đồng.",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
+   "t": "2026-12-12 06:54",
+   "tag": "Doanh nghiệp",
+   "title": "CII quay lại dùng 5.217,7 tỷ đồng trái phiếu để triển khai dự án mở rộng cao tốc TP.HCM – Trung Lương – Mỹ Thuận",
+   "sum": "CII dùng 5.217,7 tỷ đồng trái phiếu cho dự án mở rộng đường cao tốc TP.HCM – Trung Lương – Mỹ Thuận.",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
+   "t": "2026-12-11 15:31",
+   "tag": "Doanh nghiệp",
+   "title": "Vinasun (VNS): Tổng giám đốc đã mua xong hơn 6 triệu cổ phiếu",
+   "sum": "Tổng giám đốc Vinasun (VNS) hoàn tất mua hơn 6 triệu cổ phiếu.",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
+   "t": "2026-12-11 15:29",
+   "tag": "Doanh nghiệp",
+   "title": "Royal Invest (RYG): Chủ tịch HĐQT bị bán giải chấp 119.600 cổ phiếu trong thời gian đăng ký mua 1,5 triệu cổ phiếu",
+   "sum": "Chủ tịch HĐQT RYG bị bán giải chấp 119.600 cổ phiếu trong thời gian đang đăng ký mua 1,5 triệu cổ phiếu (30/11–23/12).",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
+   "t": "2026-12-11 15:01",
+   "tag": "Doanh nghiệp",
+   "title": "Chứng khoán TP.HCM (HCM) chốt quyền chia cổ tức bằng tiền mặt, tỷ lệ 4%",
+   "sum": "HSC tạm ứng cổ tức 2026 bằng tiền 4% (400 đồng/cp): chốt danh sách 29/12, giao dịch không hưởng quyền 28/12, thanh toán dự kiến 20/01/2027; dự chi hơn 548 tỷ đồng cho hơn 1,37 tỷ cổ phiếu.",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
+   "t": "2026-12-11 11:29",
+   "tag": "Doanh nghiệp",
+   "title": "Rau quả Thực phẩm An Giang (ANT) được chấp thuận chào bán 20 triệu cổ phiếu để trả nợ",
+   "sum": "ANT được chấp thuận chào bán 20 triệu cổ phiếu với mục đích trả nợ.",
+   "src": "Tin nhanh chứng khoán (ĐTCK)"
+  },
+  {
    "t": "2026-12-10 06:31",
    "tag": "Doanh nghiệp",
    "title": "LSG được chấp thuận chào bán 165 triệu cổ phiếu cho cổ đông hiện hữu",
